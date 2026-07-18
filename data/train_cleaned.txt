@@ -459,3 +459,78 @@ Concept: Cyclomatic complexity measures number of independent paths through code
 Topic: Refactoring vs Rewrite
 Question: When to refactor vs rewrite?
 Answer: Refactor when code is mostly good but needs improvement. Rewrite when cost of maintaining exceeds rebuild cost. Consider business continuity, team knowledge, and technical debt. Strangler pattern allows gradual replacement. Never do big-bang rewrites without incremental delivery.
+
+The Vision of Trinidad Municipal College (TMC) is:
+VISION: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+
+Question: What is the vision of Trinidad Municipal College?
+Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+
+Question: What is the vision of TMC?
+Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+
+TMC stands for Trinidad Municipal College.
+
+Question: What does TMC stand for?
+Answer: TMC stands for Trinidad Municipal College.
+
+The Mission of Trinidad Municipal College (TMC) is:
+MISSION: To build well-trained, competent and employable professionals, who will meet the demands of the local and international work places.
+
+Question: What is the mission of Trinidad Municipal College?
+Answer: To build well-trained, competent and employable professionals, who will meet the demands of the local and international work places.
+
+Question: What is the mission of TMC?
+Answer: To build well-trained, competent and employable professionals, who will meet the demands of the local and international work places.
+
+The Goal of Trinidad Municipal College (TMC) is:
+GOAL: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent that can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+
+Question: What is the goal of Trinidad Municipal College?
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent that can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+
+The Philosophy of Trinidad Municipal College (TMC) is:
+PHILOSOPHY: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism and excellence.
+
+Question: What is the philosophy of TMC?
+Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism and excellence.
+
+The Slogan of Trinidad Municipal College (TMC) is:
+SLOGAN: TMC is committed to public educational services second to none.
+
+Question: What is the slogan of TMC?
+Answer: TMC is committed to public educational services second to none.
+
+Trinidad Municipal College offers the following academic programs:
+
+College of Teacher Education
+- Bachelor of Elementary Education major in General Content
+- Bachelor of Secondary Education major in English
+
+College of Arts and Sciences
+- Bachelor of Arts major in Political Science
+- Bachelor of Arts major in Communication
+
+College of Computer Studies
+- Bachelor of Science in Information Technology
+
+College of Criminal Justice Education
+- Bachelor of Science in Criminology
+
+College of Office Administration
+- Bachelor of Science in Office Administration
+
+Technical-Vocational Courses
+- Shielded Metal Arc Welding NC I
+- Shielded Metal Arc Welding NC II
+
+Question: What academic programs does TMC offer?
+Answer: TMC offers programs under the College of Teacher Education, College of Arts and Sciences, College of Computer Studies, College of Criminal Justice Education, College of Office Administration, and Technical-Vocational courses.
+
+Question: What courses are offered in the College of Computer Studies?
+Answer: Bachelor of Science in Information Technology.
+
+Question: What technical-vocational courses does TMC offer?
+Answer: Shielded Metal Arc Welding NC I and Shielded Metal Arc Welding NC II.
+
+Creator: Jelren Park the cutest , tall , dark and handsome in MABINI.
