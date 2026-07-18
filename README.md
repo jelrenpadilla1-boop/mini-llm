@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mini LLM
 
 A small character-level language model built with PyTorch. This project includes a training script (`train.py`) and an interactive chat/testing script (`agent.py`).
@@ -218,3 +219,7 @@ python generate.py
 - Do not commit `.venv`; it is already included in `.gitignore`.
 - If `checkpoints/mini_llm.pt` does not exist, train the model first using `python train.py`.
 - Training on CPU is slower than training on GPU.
+=======
+# mini-llm
+My Chatbot Project
+>>>>>>> e05cd538e257e2b244ba2ebee37762a714192b7f

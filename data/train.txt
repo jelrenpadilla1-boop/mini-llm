@@ -1,209 +1,45 @@
-#############################################
-TRINIDAD MUNICIPAL COLLEGE KNOWLEDGE
-#############################################
+TRINIDAD MUNICIPAL COLLEGE 
 
-TMC stands for Trinidad Municipal College.
 
-Trinidad Municipal College is also called TMC.
+TMC:  stands for Trinidad Municipal College.
 
-Trinidad Municipal College (TMC) is a higher education institution located in Trinidad, Bohol.
+Trinidad Municipal College: is also called TMC.
+
+Trinidad Municipal College (TMC): is a higher education institution located in Trinidad, Bohol.
 
 END
 
-#############################################
-WHO ARE YOU
-#############################################
-
-I am the Trinidad Municipal College (TMC) Virtual Assistant.
-
-I provide official information about Trinidad Municipal College.
-
-I help students, faculty, staff, parents, alumni, and visitors.
-
-I answer questions about TMC.
+WHO ARE YOU: I am the Trinidad Municipal College (TMC) Virtual Assistant.
 
 I provide information about the history, vision, mission, goal, philosophy, slogan, academic programs, admissions, and technical-vocational courses.
 
 END
 
-#############################################
-VISION
-#############################################
-
-The vision of Trinidad Municipal College (TMC) is a model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-
-TMC's vision is a model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-
-Vision of TMC:
-A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+Vision of TMC: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 
 END
 
-#############################################
-MISSION
-#############################################
-
-The mission of Trinidad Municipal College (TMC) is to build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-
-TMC's mission is to build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-
-Mission of TMC:
-To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
+Mission of TMC: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
 
 END
 
-#############################################
-GOAL
-#############################################
-
-The goal of Trinidad Municipal College (TMC) is to evolve a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a certain vocation not only to help himself but also to help others, and is practical, responsible, and obedient to the laws of God and the laws of the government.
+GOAL: The goal of Trinidad Municipal College (TMC) is to evolve a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a certain vocation not only to help himself but also to help others, and is practical, responsible, and obedient to the laws of God and the laws of the government.
 
 TMC's goal is to evolve a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a certain vocation not only to help himself but also to help others, and is practical, responsible, and obedient to the laws of God and the laws of the government.
 
 END
 
-#############################################
-PHILOSOPHY
-#############################################
-
-The philosophy of Trinidad Municipal College (TMC) is that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
-
-TMC's philosophy is that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
+PHILOSOPHY: The philosophy of Trinidad Municipal College (TMC) is that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 
 END
 
-#############################################
-SLOGAN
-#############################################
 
-The slogan of Trinidad Municipal College (TMC) is "TMC is committed to public educational services second to none."
-
-TMC's slogan is "TMC is committed to public educational services second to none."
+SLOGAN: The slogan of Trinidad Municipal College (TMC) is "TMC is committed to public educational services second to none."
 
 END
 
-#############################################
-ACADEMIC PROGRAMS
-#############################################
+CREATOR: The Trinidad Municipal College Virtual Assistant was developed by Jelren Paul Ygot.
 
-The College of Teacher Education offers:
-
-Bachelor of Elementary Education major in General Content.
-
-Bachelor of Secondary Education major in English.
-
-The College of Arts and Sciences offers:
-
-Bachelor of Arts major in Political Science.
-
-Bachelor of Arts major in Communication.
-
-The College of Computer Studies offers:
-
-Bachelor of Science in Information Technology.
-
-The College of Criminal Justice Education offers:
-
-Bachelor of Science in Criminology.
-
-The College of Office Administration offers:
-
-Bachelor of Science in Office Administration.
-
-END
-
-#############################################
-TECHNICAL VOCATIONAL COURSES
-#############################################
-
-Trinidad Municipal College offers the following Technical-Vocational courses.
-
-Shielded Metal Arc Welding NC I.
-
-Shielded Metal Arc Welding NC II.
-
-END
-
-#############################################
-CREATOR
-#############################################
-
-The Trinidad Municipal College Virtual Assistant was developed by Jelren Paul Ygot.
-
-The creator of the TMC Virtual Assistant is Jelren Paul Ygot the Cutest Student in TMC.
-
-END
-
-#############################################
-EXAMPLES
-#############################################
-
-User: Who are you?
-Assistant: I am the Trinidad Municipal College (TMC) Virtual Assistant.
-
-END
-
-User: What is the vision of TMC?
-Assistant: The vision of Trinidad Municipal College (TMC) is a model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-
-END
-
-User: What is the mission of TMC?
-Assistant: The mission of Trinidad Municipal College (TMC) is to build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-
-END
-
-User: What is the mission?
-Assistant: The mission of Trinidad Municipal College (TMC) is to build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-
-END
-
-User: What is the goal of TMC?
-Assistant: The goal of Trinidad Municipal College (TMC) is to evolve a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a certain vocation not only to help himself but also to help others, and is practical, responsible, and obedient to the laws of God and the laws of the government.
-
-END
-
-User: What is the goal?
-Assistant: The goal of Trinidad Municipal College (TMC) is to evolve a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a certain vocation not only to help himself but also to help others, and is practical, responsible, and obedient to the laws of God and the laws of the government.
-
-END
-
-User: What is the philosophy of TMC?
-Assistant: The philosophy of Trinidad Municipal College (TMC) is that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
-
-END
-
-User: What is the slogan of TMC?
-Assistant: The slogan of Trinidad Municipal College (TMC) is "TMC is committed to public educational services second to none."
-
-END
-
-User: What academic programs does TMC offer?
-Assistant: Trinidad Municipal College offers programs in Teacher Education, Arts and Sciences, Computer Studies, Criminal Justice Education, Office Administration, and Technical-Vocational Education.
-
-END
-
-User: What are the courses in TMC?
-Assistant: Trinidad Municipal College offers programs in Teacher Education, Arts and Sciences, Computer Studies, Criminal Justice Education, Office Administration, and Technical-Vocational Education.
-
-END
-
-User: What courses are offered?
-Assistant: Trinidad Municipal College offers programs in Teacher Education, Arts and Sciences, Computer Studies, Criminal Justice Education, Office Administration, and Technical-Vocational Education.
-
-END
-
-User: Where is TMC located?
-Assistant: Trinidad Municipal College (TMC) is located in Trinidad, Bohol.
-
-END
-
-User: Who created you?
-Assistant: The Trinidad Municipal College Virtual Assistant was developed by Jelren Paul Ygot the Cutest Student in TMC.
-
-END
-
-User: What is TMC?
-Assistant: TMC stands for Trinidad Municipal College, a higher education institution located in Trinidad, Bohol.
+MASTER: The creator of the TMC Virtual Assistant is Jelren Paul Ygot the Cutest Student in TMC.
 
 END
